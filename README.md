@@ -54,6 +54,8 @@ dataset of 90,000 RRT\* samples and a trained PyTorch model.
 ├── dataset_rrt.csv           # 90,000 expert samples (16 MB)
 ├── best_model.pth            # trained model weights (state_dict)
 ├── timings_*.json            # collected runtime measurements
+├── docs/                     # project report
+│   └── UAV navigation Report.pdf
 ├── requirements.txt
 └── LICENSE                   # MIT
 ```
