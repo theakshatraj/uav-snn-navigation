@@ -1,20 +1,35 @@
-# Virtual environments
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
 venv/
 .venv/
 env/
 
-# Python cache
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Build artifacts
-build/
-dist/
-*.egg-info/
-
-# Editor / OS
-.vscode/
-.idea/
+# OS / editor
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+
+# Data / model artifacts
+*.npy
+*.npz
+*.joblib
+*.pt
+*.ckpt
+*.onnx
+*.zip
+*.tar
+*.gz
+
+# Logs
+*.log
+
+# Experiment outputs
+advanced_out/
+hybrid_out/
+hybrid_final_out/
